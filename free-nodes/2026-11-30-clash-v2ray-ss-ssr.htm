@@ -152,14 +152,14 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>为什么某些网站在通过代理后登录会频繁要求二次验证？</h5></div>
+    <div class="panel-body">
+        代理会改变访问 IP 与地理位置，目标站点可能检测到异常登录并触发验证码或二次验证。建议对常用账户使用白名单 IP 或在代理配置中对特定站点设置直连来避免频繁验证。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>在 Clash 中使用混合代理模式有什么好处？</h5></div>
     <div class="panel-body">
         Clash 的混合代理模式允许同时运行多个代理协议和端口监听，从而实现流量分流。它可以为不同的应用或域名设置不同的代理方式，提高灵活性与连接稳定性，非常适合多协议用户使用。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS 的 XTLS 模式能提升传输效率吗？</h5></div>
-    <div class="panel-body">
-        XTLS 模式通过减少冗余加密和握手次数，降低延迟，提高吞吐量。在高并发和短连接场景下，效率明显优于普通 TLS，同时保持数据安全性和隐蔽性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Nekobox 是否支持多客户端节点管理？</h5></div>
@@ -167,19 +167,14 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
         支持。Nekobox 与 Shadowsocks、Clash 等客户端独立运行，互不干扰。用户可通过策略组灵活管理节点，实现多客户端分流和网络优化。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>VLESS 的 XTLS 模式能提升传输效率吗？</h5></div>
+    <div class="panel-body">
+        XTLS 模式通过减少冗余加密和握手次数，降低延迟，提高吞吐量。在高并发和短连接场景下，效率明显优于普通 TLS，同时保持数据安全性和隐蔽性。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>WinXray 的 PAC 模式适合哪些使用场景？</h5></div>
     <div class="panel-body">
         PAC 模式可根据规则文件动态判断流量是否走代理。适合访问国内外混合网站环境，无需手动切换节点，程序自动分流，提高网络访问效率和稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 协议如何配置优化抗封锁？</h5></div>
-    <div class="panel-body">
-        SSR 可通过选择合适协议、混淆方式和端口来降低被检测风险。合理配置可增强节点隐蔽性，提高长期稳定性，确保科学上网体验顺畅且可靠。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>为什么某些网站在通过代理后登录会频繁要求二次验证？</h5></div>
-    <div class="panel-body">
-        代理会改变访问 IP 与地理位置，目标站点可能检测到异常登录并触发验证码或二次验证。建议对常用账户使用白名单 IP 或在代理配置中对特定站点设置直连来避免频繁验证。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 的延迟检测如何帮助节点选择？</h5></div>
@@ -192,14 +187,19 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
         在 Nginx 中配置 HTTPS 站点并将特定路径（如 /ray）反向代理到 V2Ray 的 WebSocket 端口，确保 proxy_set_header 设置正确（Host、X-Real-IP 等）。同时使用 certbot 获取并自动续期 TLS 证书以维护安全。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS + Reality 与 Trojan 在性能上差异大吗？</h5></div>
-    <div class="panel-body">
-        两者性能相近。VLESS + Reality 伪装更自然，适合强封锁地区；Trojan 则依托标准 TLS 实现高速连接。选择取决于服务器支持与环境稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Potatso Lite 是否可以手动管理多个节点？</h5></div>
     <div class="panel-body">
-        支持。用户可以手动输入节点参数或扫描二维码导入节点，并可进行修改或删除。虽然不支持订阅自动更新，但足够满足轻量用户对节点管理和分流的基本需求。    </div>
+        支持。用户可以手动输入节点参数或扫描二维码导入节点，并可进行修改或删除。虽然不支持订阅自动更新，但足够满足轻量用户对节点管理和分流的基本需求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 协议如何配置优化抗封锁？</h5></div>
+    <div class="panel-body">
+        SSR 可通过选择合适协议、混淆方式和端口来降低被检测风险。合理配置可增强节点隐蔽性，提高长期稳定性，确保科学上网体验顺畅且可靠。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VLESS + Reality 与 Trojan 在性能上差异大吗？</h5></div>
+    <div class="panel-body">
+        两者性能相近。VLESS + Reality 伪装更自然，适合强封锁地区；Trojan 则依托标准 TLS 实现高速连接。选择取决于服务器支持与环境稳定性。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -247,16 +247,16 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-7.htm" title="11月7日最新订阅分享 | 22.5M/S|2025年Trojan节点/V2ray节点/SSR节点/Singbox节点/Clash节点/Shadowrocket节点免费节点地址链接">11月7日最新订阅分享 | 22.5M/S|2025年Trojan节点/V2ray节点/SSR节点/Singbox节点/Clash节点/Shadowrocket节点免费节点地址链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-31.htm" title="10月31日最新订阅分享 | 19.8M/S|2025年Singbox节点/V2ray节点/Trojan节点/Shadowrocket节点/Clash节点/SSR节点免费节点地址链接">10月31日最新订阅分享 | 19.8M/S|2025年Singbox节点/V2ray节点/Trojan节点/Shadowrocket节点/Clash节点/SSR节点免费节点地址链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-28-free-node-subscribe.htm" title="11月28日最新订阅分享 | 22.7M/S|2026年V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点免费节点地址链接">11月28日最新订阅分享 | 22.7M/S|2026年V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点免费节点地址链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-16-clash-node.htm" title="10月16日最新订阅分享 | 20.5M/S|2025年Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Trojan节点/Clash节点免费节点地址链接">10月16日最新订阅分享 | 20.5M/S|2025年Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Trojan节点/Clash节点免费节点地址链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-8-free-clash.htm" title="11月8日最新订阅分享 | 20.5M/S|2026年Shadowrocket节点/Trojan节点/Clash节点/SSR节点/Singbox节点/V2ray节点免费节点地址链接">11月8日最新订阅分享 | 20.5M/S|2026年Shadowrocket节点/Trojan节点/Clash节点/SSR节点/Singbox节点/V2ray节点免费节点地址链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-2-node-share.htm" title="11月2日最新订阅分享 | 19.6M/S|2025年SSR节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash节点/Trojan节点免费节点地址链接">11月2日最新订阅分享 | 19.6M/S|2025年SSR节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash节点/Trojan节点免费节点地址链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-clash-subscribe-2026-10-21.htm" title="10月21日最新订阅分享 | 21.2M/S|2025年Clash节点/V2ray节点/Shadowrocket节点/Trojan节点/Singbox节点/SSR节点免费节点地址链接">10月21日最新订阅分享 | 21.2M/S|2025年Clash节点/V2ray节点/Shadowrocket节点/Trojan节点/Singbox节点/SSR节点免费节点地址链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-27.htm" title="10月27日最新订阅分享 | 20.7M/S|2025年V2ray节点/SSR节点/Trojan节点/Singbox节点/Clash节点/Shadowrocket节点免费节点地址链接">10月27日最新订阅分享 | 20.7M/S|2025年V2ray节点/SSR节点/Trojan节点/Singbox节点/Clash节点/Shadowrocket节点免费节点地址链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/clash-windows-2026-11-27.htm" title="11月27日最新订阅分享 | 22.3M/S|2026年V2ray节点/Trojan节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点免费节点地址链接">11月27日最新订阅分享 | 22.3M/S|2026年V2ray节点/Trojan节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点免费节点地址链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-node-github-2026-11-15.htm" title="11月15日最新订阅分享 | 18.1M/S|2026年V2ray节点/Clash节点/Singbox节点/Trojan节点/SSR节点/Shadowrocket节点免费节点地址链接">11月15日最新订阅分享 | 18.1M/S|2026年V2ray节点/Clash节点/Singbox节点/Trojan节点/SSR节点/Shadowrocket节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-free-node-subscribe.htm" title="11月18日最新订阅分享 | 19.7M/S|2026年V2ray节点/Trojan节点/Shadowrocket节点/SSR节点/Singbox节点/Clash节点免费节点地址链接">11月18日最新订阅分享 | 19.7M/S|2026年V2ray节点/Trojan节点/Shadowrocket节点/SSR节点/Singbox节点/Clash节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-8-clash-v2ray-ss-ssr.htm" title="12月8日最新订阅分享 | 21.8M/S|2026年Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Trojan节点/Clash节点免费节点地址链接">12月8日最新订阅分享 | 21.8M/S|2026年Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Trojan节点/Clash节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-19.htm" title="11月19日最新订阅分享 | 22M/S|2026年Singbox节点/Clash节点/Trojan节点/SSR节点/Shadowrocket节点/V2ray节点免费节点地址链接">11月19日最新订阅分享 | 22M/S|2026年Singbox节点/Clash节点/Trojan节点/SSR节点/Shadowrocket节点/V2ray节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-29.htm" title="11月29日最新订阅分享 | 20.8M/S|2026年Clash节点/SSR节点/Shadowrocket节点/Trojan节点/V2ray节点/Singbox节点免费节点地址链接">11月29日最新订阅分享 | 20.8M/S|2026年Clash节点/SSR节点/Shadowrocket节点/Trojan节点/V2ray节点/Singbox节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-16-free-ssr-node.htm" title="11月16日最新订阅分享 | 20.8M/S|2026年Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点免费节点地址链接">11月16日最新订阅分享 | 20.8M/S|2026年Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-28-free-node-subscribe.htm" title="11月28日最新订阅分享 | 22.7M/S|2026年V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点免费节点地址链接">11月28日最新订阅分享 | 22.7M/S|2026年V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-26-free-ssr-node.htm" title="11月26日最新订阅分享 | 19.1M/S|2026年Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/V2ray节点/Clash节点免费节点地址链接">11月26日最新订阅分享 | 19.1M/S|2026年Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/V2ray节点/Clash节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-node-github-2026-11-21.htm" title="11月21日最新订阅分享 | 20.8M/S|2026年V2ray节点/Shadowrocket节点/Clash节点/Singbox节点/SSR节点/Trojan节点免费节点地址链接">11月21日最新订阅分享 | 20.8M/S|2026年V2ray节点/Shadowrocket节点/Clash节点/Singbox节点/SSR节点/Trojan节点免费节点地址链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-30-clash-v2ray-ss-ssr.htm" title="11月30日最新订阅分享 | 22.3M/S|2026年SSR节点/V2ray节点/Clash节点/Trojan节点/Shadowrocket节点/Singbox节点免费节点地址链接">11月30日最新订阅分享 | 22.3M/S|2026年SSR节点/V2ray节点/Clash节点/Trojan节点/Shadowrocket节点/Singbox节点免费节点地址链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -268,13 +268,10 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">1</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">8</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
-            </li>
-                        <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                     </ul>
     </div>
